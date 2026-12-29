@@ -6,6 +6,10 @@ I’ve always seen **model–system–hardware co-design** as the key to running
 
 <a href="https://qqtang-code.github.io/#publications">
   <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/still-research-mobile-dark.svg">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="./assets/still-research-mobile-light.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still-research-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-research-light.svg">
     <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/research-mobile-dark.svg">
     <source media="(max-width: 680px)" srcset="./assets/research-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/research-dark.svg">
