@@ -1,41 +1,16 @@
-<div align="center">
+### Hi, I’m Quantong Qiu 👋
 
-# Quantong Qiu
+I’m a master’s student at **Soochow University**, advised by [Juntao Li](https://lijuntaopku.github.io/). I work on **efficient LLM inference**.
 
-Master's Student @ Soochow University · Efficient LLM Inference & KV-Cache Compression
+I’ve always seen **model–system–hardware co-design** as the key to running frontier LLMs efficiently at scale.
 
-[![Website](https://img.shields.io/badge/Website-Portfolio-3b5998?style=flat-square&logo=google-chrome&logoColor=white)](https://qqtang-code.github.io/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Citations-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com.hk/citations?hl=en&pli=1&user=-NrbKG0AAAAJ)
-[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View_CV-FF5722?style=flat-square&logo=adobe-acrobat-reader&logoColor=white)](https://drive.google.com/file/d/1_BAAUtyllaRHi40zE2SOz-5jx_vcePyK/view)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:q_qtang@163.com)
+<a href="https://qqtang-code.github.io/#publications">
+  <picture>
+    <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/research-mobile-dark.svg">
+    <source media="(max-width: 680px)" srcset="./assets/research-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/research-dark.svg">
+    <img src="./assets/research-light.svg" width="100%" alt="Efficient LLM Inference. May 2025, OTT, KV cache quantization. July 2025, CaliDrop, Recovering Semantic Loss in Extreme KV Cache Compression via Query-Based Calibration. November 2025, LOOM-Scope, Core Contributor focused on inference acceleration. January 2026, Elastic Attention, routing per head. April 2026, Flux Attention, routing per layer. Now, model–system–hardware co-design as a Core Contributor to Meta-Infer. Open publications.">
+  </picture>
+</a>
 
-</div>
-
-<p align="center">━━━━━━━━━━ ✦ ━━━━━━━━━━</p>
-
-<div align="left">
-
-## About
-
-I am a Master's student at the **Key Laboratory of Data Intelligence and Advanced Computing, Soochow University**, supervised by **Prof. Juntao Li**.
-
-My work focuses on **efficient inference for large language models** — from KV-cache compression to sparse attention mechanisms.
-
-## Research
-
-- 🧠 **Efficient LLM Inference** — pushing the limits of fast, economical LLM serving
-- 💾 **KV-Cache Compression** — shrinking the memory footprint of long-context inference
-- ⚡ **Sparse Attention** — focusing computation on what matters most
-- 🔬 **Model Optimization** — keeping models lean without sacrificing quality
-
-</div>
-
-<p align="center">━━━━━━━━━━ ✦ ━━━━━━━━━━</p>
-
-<div align="center">
-
-*"Advancing AI through innovative research and optimization."*
-
-© 2026 Quantong Qiu
-
-</div>
+[Homepage](https://qqtang-code.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=-NrbKG0AAAAJ) · [CV (中文)](https://qqtang-code.github.io/assets/quantong_CV_zh.pdf) · [Email](mailto:qtqiu@stu.suda.edu.cn)
