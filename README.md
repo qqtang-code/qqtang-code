@@ -17,4 +17,4 @@ I’ve always seen **model–system–hardware co-design** as the key to running
   </picture>
 </a>
 
-[Homepage](https://qqtang-code.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=-NrbKG0AAAAJ) · [CV (中文)](https://qqtang-code.github.io/assets/quantong_CV_zh.pdf) · [Email](mailto:qtqiu@stu.suda.edu.cn)
+[Homepage](https://qqtang-code.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=-NrbKG0AAAAJ) · [CV (中文)](https://qqtang-code.github.io/assets/quantong_CV_zh.pdf) · [Meta-Infer](https://github.com/Meta-Stone-AI/Meta-Infer) · [Email](mailto:qtqiu@stu.suda.edu.cn)
